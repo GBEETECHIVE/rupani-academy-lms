@@ -1,0 +1,8 @@
+# Allow Apache access to the application directory (required for CodeIgniter routing).
+<IfModule authz_core_module>
+    Require all granted
+</IfModule>
+<IfModule !authz_core_module>
+    Allow from all
+</IfModule>
+

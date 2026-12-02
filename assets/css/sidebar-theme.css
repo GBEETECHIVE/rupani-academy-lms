@@ -1,0 +1,126 @@
+/* LMS sidebar theme overrides loaded after the vendor skin. */
+.sidebar-left,
+html.sidebar-light:not(.dark) .sidebar-left {
+    background-color: #081b2b !important;
+    background-image: linear-gradient(rgba(74, 145, 174, .045) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(74, 145, 174, .045) 1px, transparent 1px),
+        linear-gradient(180deg, #123a55 0%, #081b2b 72%) !important;
+    background-size: 24px 24px, 24px 24px, 100% 100% !important;
+    box-shadow: 10px 0 28px rgba(8, 29, 47, .28) !important;
+}
+
+.sidebar-left .sidebar-header,
+html.sidebar-light:not(.dark) .sidebar-left .sidebar-header {
+    background: linear-gradient(135deg, #1c5872 0%, #12405b 54%, #0b263d 100%) !important;
+    border-bottom-color: rgba(255, 255, 255, .1) !important;
+}
+
+.sidebar-left .nano,
+.sidebar-left .nano:hover,
+html.sidebar-light:not(.dark) .sidebar-left .nano,
+html.sidebar-light:not(.dark) .sidebar-left .nano:hover {
+    background-color: #081b2b !important;
+    background-image: linear-gradient(rgba(74, 145, 174, .045) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(74, 145, 174, .045) 1px, transparent 1px),
+        linear-gradient(180deg, #123a55 0%, #081b2b 72%) !important;
+    background-size: 24px 24px, 24px 24px, 100% 100% !important;
+    box-shadow: 10px 0 28px rgba(8, 29, 47, .28) !important;
+}
+
+html.sidebar-light:not(.dark) .header,
+html.sidebar-light:not(.dark) .header .logo-env,
+html.sidebar-light:not(.dark) .header .header-left,
+html.sidebar-light:not(.dark) .header .header-right,
+html.dark .header,
+html.dark .header .logo-env,
+html.dark .header .header-left,
+html.dark .header .header-right {
+    background-color: #ffffff !important;
+    background-image: none !important;
+    border-bottom-color: #e5e7eb !important;
+}
+
+html.sidebar-light:not(.dark) .header .header-menu-icon,
+html.sidebar-light:not(.dark) .header .header-menu-icon i,
+html.sidebar-light:not(.dark) .header .toggle-sidebar-left,
+html.sidebar-light:not(.dark) .header .header-menu > li > a,
+html.dark .header .header-menu-icon,
+html.dark .header .header-menu-icon i,
+html.dark .header .toggle-sidebar-left,
+html.dark .header .header-menu > li > a {
+    color: #26384a !important;
+}
+
+html.sidebar-light:not(.dark) .header .header-menu-icon:hover,
+html.sidebar-light:not(.dark) .header .toggle-sidebar-left:hover,
+html.sidebar-light:not(.dark) .header .header-menu > li > a:hover,
+html.dark .header .header-menu-icon:hover,
+html.dark .header .toggle-sidebar-left:hover,
+html.dark .header .header-menu > li > a:hover {
+    color: #0f9f96 !important;
+}
+
+html.sidebar-light:not(.dark) .header .toggle-sidebar-left,
+html.dark .header .toggle-sidebar-left {
+    border-color: #d7dee5 !important;
+}
+
+.header .header-menu-icon,
+.header .header-menu-icon i,
+.header .toggle-sidebar-left,
+.header .header-menu > li > a {
+    color: #e1edf5 !important;
+}
+
+.header .header-menu-icon:hover,
+.header .toggle-sidebar-left:hover,
+.header .header-menu > li > a:hover {
+    color: #36d6c2 !important;
+}
+
+.header .toggle-sidebar-left {
+    border-color: rgba(255, 255, 255, .22) !important;
+}
+
+.header .separator {
+    background-color: #d7dee5 !important;
+}
+
+.page-header {
+    background: linear-gradient(135deg, #1c5872 0%, #12405b 54%, #0b263d 100%) !important;
+    border-bottom: 1px solid rgba(255, 255, 255, .1) !important;
+    box-shadow: 0 5px 14px rgba(8, 29, 47, .2) !important;
+}
+
+.page-header h2,
+.page-header a,
+.page-header .page-title-icon {
+    color: #f5fbff !important;
+}
+
+.page-header .page-title-icon {
+    border-color: #36d6c2 !important;
+    background: rgba(54, 214, 194, .12) !important;
+}
+
+@media only screen and (max-width: 767px) {
+    .sidebar-left,
+    html.sidebar-light:not(.dark) .sidebar-left {
+        background-color: #081b2b !important;
+        background-image: linear-gradient(rgba(74, 145, 174, .045) 1px, transparent 1px),
+            linear-gradient(90deg, rgba(74, 145, 174, .045) 1px, transparent 1px),
+            linear-gradient(180deg, #123a55 0%, #081b2b 72%) !important;
+    }
+
+    html.sidebar-light:not(.dark) .header,
+    html.sidebar-light:not(.dark) .header .logo-env,
+    html.sidebar-light:not(.dark) .header .header-left,
+    html.sidebar-light:not(.dark) .header .header-right,
+    html.dark .header,
+    html.dark .header .logo-env,
+    html.dark .header .header-left,
+    html.dark .header .header-right {
+        background: #ffffff !important;
+        background-image: none !important;
+    }
+}

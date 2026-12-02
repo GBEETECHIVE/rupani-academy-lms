@@ -1,0 +1,16 @@
+.vscode/
+application/logs/*
+!application/logs/.gitkeep
+*.sql
+*.sql.gz
+# User data: never commit
+uploads/db_backup/*
+uploads/db_temp/*
+uploads/images/**
+uploads/attachments/**
+uploads/online_ad_documents/*
+uploads/documents/*
+uploads/lesson_plain/*
+uploads/reception/**
+!**/.gitkeep
+!**/
